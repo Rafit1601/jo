@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Click Image</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
+            margin: 0;
+        }
+
+        h1{
+            cursor: pointer;
+            color: #2563eb;
+            font-size: 28px;
+            transition: 0.3s;
+        }
+
+        h1:hover{
+            color: red;
+        }
+
+        img{
+            display: none;
+            margin-top: 20px;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Mobile */
+        @media (max-width: 600px){
+            h1{
+                font-size: 40px;
+            }
+
+            img{
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="title">ah jm</h1>
+
+    <img id="myImage" src="images/1.jpg" alt="Image">
+
+    <script>
+        const title = document.getElementById("title");
+        const image = document.getElementById("myImage");
+
+        title.addEventListener("click", () => {
+            image.style.display = (image.style.display === "block") ? "none" : "block";
+        });
+    </script>
+
+</body>
+</html>
